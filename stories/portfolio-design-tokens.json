@@ -1,0 +1,50 @@
+{
+  "$schema": "https://design-tokens.github.io/community-group/format/",
+  "meta": {
+    "name": "PRINT / DIMENSION",
+    "version": "1.0.0",
+    "experience": "QA Control Room"
+  },
+  "color": {
+    "primitive": {
+      "ink950": { "$value": "#08090D", "$type": "color" },
+      "ink900": { "$value": "#0A0B10", "$type": "color" },
+      "ink850": { "$value": "#101117", "$type": "color" },
+      "ink800": { "$value": "#151720", "$type": "color" },
+      "paper50": { "$value": "#F6F2E9", "$type": "color" },
+      "paper100": { "$value": "#ECE8DF", "$type": "color" },
+      "cyan400": { "$value": "#31D7FF", "$type": "color" },
+      "magenta400": { "$value": "#FF3CAC", "$type": "color" },
+      "yellow400": { "$value": "#FFD84D", "$type": "color" },
+      "green400": { "$value": "#5CE1A3", "$type": "color" },
+      "red400": { "$value": "#FF4F5E", "$type": "color" },
+      "violet400": { "$value": "#8B5CF6", "$type": "color" }
+    },
+    "qa": {
+      "info": { "$value": "{color.primitive.cyan400}", "$type": "color" },
+      "pass": { "$value": "{color.primitive.green400}", "$type": "color" },
+      "warning": { "$value": "{color.primitive.yellow400}", "$type": "color" },
+      "fail": { "$value": "{color.primitive.red400}", "$type": "color" },
+      "interaction": { "$value": "{color.primitive.magenta400}", "$type": "color" }
+    }
+  },
+  "font": {
+    "family": {
+      "display": { "$value": "Bricolage Grotesque", "$type": "fontFamily" },
+      "sans": { "$value": "Space Grotesk", "$type": "fontFamily" },
+      "mono": { "$value": "Geist Mono", "$type": "fontFamily" }
+    }
+  },
+  "layout": {
+    "container": { "$value": "1180px", "$type": "dimension" },
+    "touchTargetMin": { "$value": "44px", "$type": "dimension" }
+  },
+  "motion": {
+    "duration": {
+      "fast": { "$value": "120ms", "$type": "duration" },
+      "base": { "$value": "240ms", "$type": "duration" },
+      "slow": { "$value": "520ms", "$type": "duration" },
+      "cinematic": { "$value": "1000ms", "$type": "duration" }
+    }
+  }
+}
